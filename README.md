@@ -8,9 +8,8 @@
   ---
 
   [![GitHub followers](https://img.shields.io/github/followers/faiz94574-dotcom?style=for-the-badge&logo=github&color=2ea44f)](https://github.com/faiz94574-dotcom)
-  [![GitHub stars](https://img.shields.io/github/stars/faiz94574-dotcom?style=for-the-badge&logo=republicofgamers&color=gold)](https://github.com/faiz94574-dotcom)
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
+  
+ 
 </div>
 
 <br />
@@ -28,14 +27,16 @@
 
 ## 📁 Daftar Tugas
 
-- [x] **Tugas Pertemuan 3:** Dasar HTML & CSS
-- [x] **Tugas Pertemuan 6-8:** Pemrograman PHP & Logika Diskon
-- [/] **Tugas UTS:** Pemrograman Web lanjut
+- [x] **Tugas Pertemuan 1:** Dasar HTML & CSS
+- [x] **Tugas Pertemuan 2:** Pemrograman PHP & Logika Diskon
+- [/] **Tugas UTS:** Pemrograman Web lanjut done
+- [/] **Menjadi tugas lanjutan praktikum**
+
 
 ---
 
 <div align="center">
 
-  *Buat tugas PABW anjay.*
+  *Pengembangan Aplikasi Berbasis Web.*
 
 </div>
