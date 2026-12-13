@@ -1,0 +1,14 @@
+LAPORAN ANALISIS ERROR TUGAS 3
+
+1. Error pada proses-pendaftaran-2.php:
+   - Baris 13: Variabel 'sekolah' kurang tanda '$' (seharusnya $sekolah).
+   - Baris 16: Penulisan syntax SQL 'VALUE' salah, seharusnya 'VALUES'.
+
+2. Error pada koneksi.php:
+   - Variabel $password diisi '12345'. Secara default untuk XAMPP/Localhost, password database adalah kosong (''). Ini menyebabkan error koneksi.
+
+3. Masalah Keamanan & Best Practices:
+   - Kode awal rentan terhadap SQL Injection karena memasukkan data input pengguna secara langsung ke dalam query string. Perbaikan dilakukan dengan menggunakan Prepared Statements.
+
+4. Masalah HTML:
+   - Tag <!DOCTYPE > tidak lengkap. Diperbaiki menjadi <!DOCTYPE html>.
