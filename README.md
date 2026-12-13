@@ -31,7 +31,7 @@
 - [x] **Tugas Pertemuan 2:** Pemrograman PHP & Logika Diskon
 - [/] **Tugas UTS:** Pemrograman Web lanjut done
 - [/] **Menjadi tugas lanjutan praktikum**
-- 
+
 
 ---
 
