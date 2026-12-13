@@ -27,9 +27,11 @@
 
 ## 📁 Daftar Tugas
 
-- [x] **Tugas Pertemuan 3:** Dasar HTML & CSS
-- [x] **Tugas Pertemuan 6-8:** Pemrograman PHP & Logika Diskon
-- [/] **Tugas UTS:** Pemrograman Web lanjut
+- [x] **Tugas Pertemuan 1:** Dasar HTML & CSS
+- [x] **Tugas Pertemuan 2:** Pemrograman PHP & Logika Diskon
+- [/] **Tugas UTS:** Pemrograman Web lanjut done
+- [/] **Menjadi tugas lanjutan praktikum**
+- 
 
 ---
 
