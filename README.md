@@ -8,9 +8,8 @@
   ---
 
   [![GitHub followers](https://img.shields.io/github/followers/faiz94574-dotcom?style=for-the-badge&logo=github&color=2ea44f)](https://github.com/faiz94574-dotcom)
-  [![GitHub stars](https://img.shields.io/github/stars/faiz94574-dotcom?style=for-the-badge&logo=republicofgamers&color=gold)](https://github.com/faiz94574-dotcom)
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
+  
+ 
 </div>
 
 <br />
