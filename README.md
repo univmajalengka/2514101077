@@ -37,6 +37,6 @@
 
 <div align="center">
 
-  *Buat tugas PABW anjay.*
+  *Pengembangan Aplikasi Berbasis Web.*
 
 </div>
